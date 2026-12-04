@@ -3,4 +3,4 @@
 
 
 ## the gitignore file
-- the .gitignore file ignores files so that they should not be tracked by git
+- The .gitignore file ignores files so that they should not be tracked by git.
